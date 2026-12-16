@@ -1,2 +1,0 @@
-# website
-aduhai cik
